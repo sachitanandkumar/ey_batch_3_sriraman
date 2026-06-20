@@ -1,0 +1,4 @@
+SQL Username
+
+username root
+password P@%%w0rd
